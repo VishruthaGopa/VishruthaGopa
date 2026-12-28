@@ -57,4 +57,4 @@ I'm a Computer Science Honours student at Carleton University.
 
 ## 🤝 Connect
 
-[LinkedIn](https://linkedin.com/in/vishrutha-gopa) · [Portfolio]([https://personal-website-vish-3968.vercel.app/#home](https://personal-website-vishrutha.vercel.app/))
+[LinkedIn](https://linkedin.com/in/vishrutha-gopa) · [Portfolio](https://personal-website-vishrutha.vercel.app/)
